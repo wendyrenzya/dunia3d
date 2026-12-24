@@ -2,6 +2,8 @@
 
 Kota kecil 3D yang berjalan langsung di browser HP dan desktop. Dibuat dengan Three.js, tanpa proses build dan tanpa game engine.
 
+Coba langsung: https://wendyrenzya.github.io/dunia-3d-web/
+
 ## Menjalankan
 
 ```
