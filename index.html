@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Dunia 3D di Browser | Renzy</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0b0b14; overscroll-behavior: none; font-family: system-ui, sans-serif; color: #f4ecff; }
+  #gl { display: block; touch-action: none; }
+  p { position: fixed; left: 0; right: 0; margin: 0; text-align: center; pointer-events: none; text-shadow: 0 1px 3px #000; }
+  #info { bottom: 16px; font-size: 14px; }
+  #muat { top: 45%; }
+</style>
+</head>
+<body>
+<canvas id="gl"></canvas>
+<p id="muat">Memuat...</p>
+<p id="info">Ketuk tanah untuk berjalan | Three.js | Renzy</p>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
