@@ -34,3 +34,7 @@ Buka `http://localhost:8000`, lalu ketuk tanah untuk berjalan.
 - Gambar rumput, kebun, dan kolam di `assets/gen/` dibuat dengan generator gambar AI
 
 Dibuat oleh Renzy.
+
+## Lisensi
+
+Kode di repo ini berlisensi MIT. Pustaka dan model pihak ketiga mengikuti lisensinya masing-masing (lihat berkas LISENSI.md).
