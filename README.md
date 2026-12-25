@@ -4,6 +4,12 @@ Kota kecil 3D yang berjalan langsung di browser HP dan desktop. Dibuat dengan Th
 
 Coba langsung: https://wendyrenzya.github.io/dunia3d/
 
+![Jalan dan rumah](docs/rumah.jpg)
+
+| Halte dan gereja | Pasar |
+|---|---|
+| ![Halte dan gereja](docs/halte.jpg) | ![Pasar](docs/pasar.jpg) |
+
 ## Menjalankan
 
 ```
